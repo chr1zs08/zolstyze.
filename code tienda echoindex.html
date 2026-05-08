@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda Online</title>
+    <style>
+        /* Aquí definimos cómo se ve la página */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background: #333; color: white; padding: 1rem; text-align: center; }
+        .contenedor { max-width: 1000px; margin: 20px auto; display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .producto { background: white; border: 1px solid #ddd; border-radius: 8px; width: 250px; margin: 10px; padding: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .producto img { max-width: 100%; border-radius: 5px; height: 200px; object-fit: cover; }
+        .precio { color: #27ae60; font-size: 1.2rem; font-weight: bold; margin: 10px 0; }
+        .boton-comprar { background: #e67e22; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; text-decoration: none; display: inline-block; }
+        .boton-comprar:hover { background: #d35400; }
+        footer { text-align: center; padding: 20px; background: #333; color: white; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mi Tienda de Tecnología</h1>
+    <p>Los mejores productos en Coquimbo y todo Chile</p>
+</header>
+
+<div class="contenedor">
+    <div class="producto">
+        <img src="https://via.placeholder.com/250x200" alt="Producto 1">
+        <h3>Mouse Gamer Pro</h3>
+        <p>Alta precisión para Fortnite y shooters.</p>
+        <div class="precio">$25.990</div>
+        <a href="https://wa.me/TUNUMERO" class="boton-comprar">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="producto">
+        <img src="https://via.placeholder.com/250x200" alt="Producto 2">
+        <h3>Teclado Mecánico</h3>
+        <p>Switches red para máxima velocidad.</p>
+        <div class="precio">$45.000</div>
+        <a href="https://wa.me/TUNUMERO" class="boton-comprar">Comprar por WhatsApp</a>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Mi Tienda Online - Contacto: tuemail@correo.com</p>
+</footer>
+
+</body>
+</html>
